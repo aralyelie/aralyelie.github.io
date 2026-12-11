@@ -1,1 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aralye | Artist Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- HEADER / NAVIGATION -->
+    <header class="site-header">
+
+        <nav class="nav-left">
+            <a href="#featured">Featured</a>
+            <a href="#about">About Me</a>
+            <a href="portfolio.html">Portfolio</a>
+        </nav>
+
+        <a href="#" class="logo-link">
+            <img src="images/SWANLOGO.png"
+                 alt="Aralye Swan Logo"
+                 class="logo">
+        </a>
+
+        <nav class="nav-right">
+            <a href="purchase.html">Purchase</a>
+            <a href="commissions.html">Commissions</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+    <!-- WELCOME-->
+    <section class="welcome-title">
+
+        <h1>Welcome</h1>
+
+        <h2>
+            Here you will find a collection of my latest work.
+            My prints will soon be available for purchase, and
+            my commissions are open! Feel free to contact me
+            with any questions! Thank you for being here,
+            have fun browsing!
+        </h2>
+
+    </section>
+
+    <main>
+        <!-- FEATURED -->
+        <section class="featured-section" id="featured">
+
+            <h2>Featured</h2>
+
+            <div class="featured">
+
+                <div class="artwork">
+                    <img src="images/artwork1.jpeg"
+                         alt="Featured artwork one">
+                </div>
+
+                <div class="artwork">
+                    <img src="images/artwork2.jpeg"
+                         alt="Featured artwork two">
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT ME-->
+        <section id="about" class="about">
+
+            <h2>About Me</h2>
+
+            <div class="about-content">
+
+                <img src="images/me.jpeg"
+                     alt="Portrait of Aralye">
+
+                <div class="about-text">
+
+                    <p>
+                        My name is Aralye Lie and I am an
+                        Inupiaq artist, born and raised in Nome, Alaska.
+                        Art has always been a passion of mine, and I strive
+                        to create pieces that reflect the
+                        beauty and culture of my heritage.
+                        This year I had the chance to create
+                        a children's book to honor my culture.
+                        After creating this book, it showed
+                        me how powerful art can be to different
+                        cultures and communities across Alaska.
+                        I hope I can continue to do so,
+                        and continue to share my art around my community.
+                    </p>
+
+                    <p>
+                        I enjoy exploring different materials,
+                        colors, and creative techniques.
+                        My work is inspired by the world
+                        around me and the stories I want
+                        to share through art.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SHORTCUTS-->
+        <section class="shortcuts">
+
+
+            <!-- PORTFOLIO -->
+            <div class="shortcut-card" id="portfolio">
+
+                <img src="images/portfolio.png"
+                     alt="Portfolio artwork">
+
+                <a href="portfolio.html">
+                    <h3>Portfolio</h3>
+                    <p>Click here to view my portfolio</p>
+                </a>
+
+            </div>
+
+            <!-- PURCHASE -->
+            <div class="shortcut-card" id="purchase">
+
+                <img src="images/purchase.png"
+                     alt="Artwork available for purchase">
+
+                <a href="purchase.html">
+                    <h3>Purchase</h3>
+                    <p>Click here to purchase prints</p>
+                </a>
+
+            </div>
+
+            <!-- COMMISSIONS -->
+            <div class="shortcut-card" id="commissions">
+
+                <img src="images/commissions.png"
+                     alt="Commission artwork">
+
+                <a href="commissions.html">
+                    <h3>Commissions</h3>
+                    <p>Click here to fill out commission forms</p>
+                </a>
+
+            </div>
+
+
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="contact">
+
+            <h2>Questions? Contact Me!</h2>
+
+            <p>I would love to hear from you!</p>
+
+            <a href="mailto:aralyelie@gmail.com">
+                Email Me
+            </a>
+
+            </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>2026 Aralye Lie</p>
+
+    </footer>
+
+
+</body>
+</html>
+            
